@@ -1,0 +1,6 @@
+{
+  "name": "Bin2Clean",
+  "description": "AI-Powered Smart Waste Management and Environmental Sustainability Platform with IoT Dustbin Monitoring, Citizen Reporting, Gamified XP & Badges, and Operations Analytics.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
